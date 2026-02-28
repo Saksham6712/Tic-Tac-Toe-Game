@@ -1,0 +1,51 @@
+    body {
+      display:flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background-color: #f0f0f0;
+      background-image: url("tic.jpg");
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      grid-template-rows: repeat(3, 100px);
+      gap: 2px;
+
+    }
+
+    h1{
+      color: rgb(10, 11, 11);
+      font-size: 100px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      align-content: center;
+      text-shadow:5px 0 #2b2323;
+    }
+   
+    .cell {
+      width: 100px;
+      height: 100px;
+      background-color: white;
+      border: 2px solid #409385;
+      display: flex;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .cell:hover {
+      background-color: #6dc7bf;
+    }
+    #b
+    {
+        border-radius: 10px;
+        font-family:'Times New Roman', Times, serif ;
+        background-color: rgb(163, 175, 171);
+        width:100px;
+        height:50px;
+        margin-top: 30px;
+        font-size:18px;
+    }
+    #b:hover{
+        background-color: rgb(20, 20, 20);
+    }
